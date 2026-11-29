@@ -5,6 +5,24 @@ import './Certificates.css'
 const Certificates = () => {
   const certificatesData = [
     {
+      id: 3,
+      title: 'Data Visualisation: Empowering Business with Effective Insights',
+      issuer: 'Tata Group - Forage',
+      date: '29/11/2026',
+      description: 'Completed practical business data visualisation tasks covering business scenario framing, visual selection, effective visual creation, and insight communication.',
+      skills: ['Data Visualisation', 'Business Insights', 'Data Storytelling'],
+      pdf: '/certificates/Kiran_Pawar_Tata_Data_Visualisation_Certificate.pdf',
+    },
+    {
+      id: 4,
+      title: 'Data Analytics Job Simulation',
+      issuer: 'Deloitte - Forage',
+      date: '29/11/2026',
+      description: 'Completed a Deloitte job simulation with practical work in data analysis and forensic technology.',
+      skills: ['Data Analytics', 'Forensic Technology', 'Data Analysis'],
+      pdf: '/certificates/Kiran_Pawar_Deloitte_Data_Analytics_Certificate.pdf',
+    },
+    {
       id: 1,
       title: 'Full Stack Java with Angular',
       issuer: 'Symbiosis Skills & Professional University',
@@ -57,7 +75,16 @@ const Certificates = () => {
           {certificatesData.map((cert) => (
             <motion.div key={cert.id} className="certificate-card" variants={itemVariants} whileHover={{ y: -10 }}>
               <div className="cert-image-wrap">
-                <img src={cert.image} alt={cert.title} className="cert-image" />
+                {cert.pdf ? (
+                  <iframe
+                    src={`${cert.pdf}#view=FitH`}
+                    title={cert.title}
+                    className="cert-image cert-pdf"
+                    loading="lazy"
+                  />
+                ) : (
+                  <img src={cert.image} alt={cert.title} className="cert-image" />
+                )}
               </div>
 
               <div className="cert-content">
@@ -81,6 +108,16 @@ const Certificates = () => {
                     </span>
                   ))}
                 </div>
+                {cert.pdf && (
+                  <a
+                    href={cert.pdf}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="certificate-link"
+                  >
+                    View Certificate
+                  </a>
+                )}
               </div>
 
               <div className="cert-decoration"></div>

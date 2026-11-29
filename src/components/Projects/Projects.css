@@ -1,6 +1,6 @@
 /* Projects Section */
 .projects {
-  background: linear-gradient(135deg, #ffffff 0%, #f0f7ff 100%);
+  background: var(--bg-primary);
   padding: 80px 50px;
 }
 
@@ -19,7 +19,7 @@
 
 /* Project Card */
 .project-card {
-  background: white;
+  background: #fffaf0;
   border-radius: 15px;
   overflow: hidden;
   box-shadow: 0 5px 20px rgba(0, 47, 167, 0.08);

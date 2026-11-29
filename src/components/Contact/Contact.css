@@ -1,6 +1,6 @@
 /* Contact Section */
 .contact {
-  background: linear-gradient(135deg, #f0f7ff 0%, #ffffff 100%);
+  background: var(--bg-secondary);
   padding: 80px 50px;
 }
 
@@ -155,9 +155,9 @@
   border: 2px solid rgba(0, 47, 167, 0.15);
   border-radius: 8px;
   font-size: 0.95rem;
-  font-family: 'Poppins', sans-serif;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   transition: all 0.3s ease;
-  background: #f8fbff;
+  background: #fffaf0;
   color: #333;
 }
 
@@ -212,7 +212,7 @@
   cursor: pointer;
   transition: all 0.3s ease;
   box-shadow: 0 4px 20px rgba(0, 47, 167, 0.3);
-  font-family: 'Poppins', sans-serif;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 .submit-btn:hover:not(:disabled) {

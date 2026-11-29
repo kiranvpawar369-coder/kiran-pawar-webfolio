@@ -10,7 +10,7 @@
 
 button {
   cursor: pointer;
-  font-family: "Poppins", sans-serif;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
 }
 
 a {
@@ -20,7 +20,7 @@ a {
 
 input,
 textarea {
-  font-family: "Poppins", sans-serif;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   background: var(--bg-secondary);
   color: var(--text-primary);
   border: 1px solid rgba(37, 99, 235, 0.2);

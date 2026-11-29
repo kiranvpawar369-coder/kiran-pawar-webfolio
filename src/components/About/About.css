@@ -1,6 +1,6 @@
 /* About Section */
 .about {
-  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+  background: var(--bg-secondary);
   padding: 80px 50px;
 }
 
@@ -48,7 +48,7 @@
 }
 
 .info-card {
-  background: white;
+  background: #fffaf0;
   padding: 30px;
   border-radius: 15px;
   text-align: center;

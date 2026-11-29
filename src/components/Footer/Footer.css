@@ -1,7 +1,7 @@
 /* Footer */
 .footer {
-  background: linear-gradient(135deg, #001f3f 0%, #0047a3 100%);
-  color: white;
+  background: #efe8d8;
+  color: #243044;
   padding: 60px 50px 30px;
   position: relative;
 }
@@ -26,7 +26,7 @@
   font-size: 1.2rem;
   font-weight: 700;
   margin-bottom: 15px;
-  color: white;
+  color: #243044;
 }
 
 /* Logo Section */
@@ -37,7 +37,7 @@
 .footer-logo {
   font-size: 2.5rem;
   font-weight: 800;
-  color: white;
+  color: #243044;
   margin-bottom: 10px;
   display: flex;
   align-items: center;
@@ -61,7 +61,7 @@
 
 .subtitle {
   font-size: 0.9rem;
-  color: #87ceeb;
+  color: #667085;
   font-weight: 400;
 }
 
@@ -79,7 +79,7 @@
 }
 
 .footer-link {
-  color: rgba(255, 255, 255, 0.8);
+  color: #667085;
   font-size: 0.95rem;
   transition: all 0.3s ease;
   cursor: pointer;
@@ -99,7 +99,7 @@
 }
 
 .footer-link:hover {
-  color: white;
+  color: #315c87;
 }
 
 .footer-link:hover::after {
@@ -117,13 +117,13 @@
   width: 45px;
   height: 45px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.15);
-  color: white;
+  background: rgba(49, 92, 135, 0.08);
+  color: #315c87;
   display: flex;
   align-items: center;
   justify-content: center;
   transition: all 0.3s ease;
-  border: 2px solid rgba(255, 255, 255, 0.3);
+  border: 2px solid rgba(49, 92, 135, 0.18);
   cursor: pointer;
 }
 
@@ -149,7 +149,7 @@
 }
 
 .copyright {
-  color: rgba(255, 255, 255, 0.7);
+  color: #667085;
   font-size: 0.9rem;
   margin: 0;
   line-height: 1.6;
