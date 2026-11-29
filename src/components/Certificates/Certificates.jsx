@@ -5,6 +5,15 @@ import './Certificates.css'
 const Certificates = () => {
   const certificatesData = [
     {
+      id: 5,
+      title: 'Nodevember 3.0 - Backend Development Workshop',
+      issuer: 'R. C. Patel Institute of Technology',
+      date: '3rd - 8th November 2025',
+      description: 'Completed a five-day backend development workshop covering Node.js, Express.js, MongoDB, REST APIs and JavaScript-based server application development.',
+      skills: ['Node.js', 'Express.js', 'MongoDB', 'REST APIs'],
+      pdf: '/certificates/Kiran_Pawar_Nodevember_3_Certificate.pdf',
+    },
+    {
       id: 3,
       title: 'Data Visualisation: Empowering Business with Effective Insights',
       issuer: 'Tata Group - Forage',

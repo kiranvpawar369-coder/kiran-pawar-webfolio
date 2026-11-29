@@ -185,6 +185,23 @@
   color: #ffffff;
 }
 
+.detail-item {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.detail-label {
+  color: #b8c7dc;
+  font-weight: 500;
+}
+
+.detail-value {
+  color: #ffffff;
+  font-weight: 700;
+}
+
 /* Grade/CGPA Badge */
 .education-grade {
   display: inline-block;

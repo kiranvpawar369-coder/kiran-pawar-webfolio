@@ -77,7 +77,7 @@ const Education = () => {
                   <div className="education-details">
                     {item.details.map((detail, idx) => (
                       <div key={idx} className="detail-item">
-                        <span className="detail-label">{detail.label}:</span>
+                        <span className="detail-label">{detail.label}</span>
                         <span className="detail-value">{detail.value}</span>
                       </div>
                     ))}
