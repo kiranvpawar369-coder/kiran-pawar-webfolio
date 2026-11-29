@@ -12,12 +12,12 @@
   --bg-tertiary: #252d3d;
   --text-primary: #ffffff;
   --text-secondary: #b8bcc8;
-  --accent-1: #dc2626;
-  --accent-2: #f59e0b;
-  --accent-3: #fbbf24;
-  --accent-4: #ff4757;
+  --accent-1: #2563eb;
+  --accent-2: #38bdf8;
+  --accent-3: #0ea5e9;
+  --accent-4: #1d4ed8;
   --glass-dark: rgba(26, 31, 46, 0.4);
-  --glass-light: rgba(220, 38, 38, 0.1);
+  --glass-light: rgba(37, 99, 235, 0.1);
   --radius-lg: 20px;
   --radius-md: 12px;
   --shadow-sm: 0 4px 15px rgba(0, 0, 0, 0.3);
@@ -32,12 +32,12 @@ body.light-mode {
   --bg-tertiary: #f0f2f7;
   --text-primary: #1a1f2e;
   --text-secondary: #6b7280;
-  --accent-1: #dc2626;
-  --accent-2: #f59e0b;
-  --accent-3: #fbbf24;
-  --accent-4: #ff4757;
+  --accent-1: #2563eb;
+  --accent-2: #0284c7;
+  --accent-3: #0ea5e9;
+  --accent-4: #1d4ed8;
   --glass-dark: rgba(255, 255, 255, 0.7);
-  --glass-light: rgba(220, 38, 38, 0.08);
+  --glass-light: rgba(37, 99, 235, 0.08);
 }
 
 html {
@@ -98,7 +98,7 @@ body {
   background: linear-gradient(90deg, var(--accent-1), var(--accent-2), var(--accent-3));
   margin: 20px auto 0;
   border-radius: 3px;
-  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.4);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.4);
 }
 
 /* Theme Toggle Button */
@@ -119,12 +119,12 @@ body {
   justify-content: center;
   font-size: 24px;
   transition: all 0.3s ease;
-  box-shadow: 0 4px 15px rgba(220, 38, 38, 0.3);
+  box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
 }
 
 .theme-toggle:hover {
   transform: scale(1.1) rotate(20deg);
-  box-shadow: 0 6px 20px rgba(220, 38, 38, 0.5);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.5);
 }
 
 /* Responsive */

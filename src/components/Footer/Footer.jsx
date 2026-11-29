@@ -34,7 +34,7 @@ const Footer = () => {
   ]
 
   const socialLinks = [
-    { icon: FaLinkedin, url: 'https://linkedin.com/in/kiran-vijay-pawar', label: 'LinkedIn' },
+    { icon: FaLinkedin, url: 'https://www.linkedin.com/in/kiran-pawar-143ab9278/', label: 'LinkedIn' },
     { icon: FaGithub, url: 'https://github.com/kiranvpawar', label: 'GitHub' },
     { icon: FiMail, url: 'mailto:kiranvpawar369@gmail.com', label: 'Email' },
   ]
@@ -96,7 +96,7 @@ const Footer = () => {
       {/* Bottom Section */}
       <div className="footer-bottom">
         <p className="copyright">
-          Â© {currentYear} Kiran Vijay Pawar. All rights reserved. | Developed with â¤ï¸ using React & Vite
+          © {currentYear} Kiran Vijay Pawar. All rights reserved. | Developed with React &amp; Vite
         </p>
       </div>
 

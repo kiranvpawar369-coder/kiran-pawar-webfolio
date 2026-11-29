@@ -69,7 +69,7 @@
   justify-content: center;
   background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
   color: white;
-  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.25);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.25);
 }
 
 .category-header h3 {

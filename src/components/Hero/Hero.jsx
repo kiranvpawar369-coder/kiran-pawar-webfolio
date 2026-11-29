@@ -76,7 +76,7 @@ const Hero = () => {
           </motion.div>
 
           <motion.div className="hero-socials" variants={itemVariants}>
-            <a href="https://linkedin.com/in/kiran-vijay-pawar" target="_blank" rel="noopener noreferrer" className="social-icon linkedin">
+            <a href="https://www.linkedin.com/in/kiran-pawar-143ab9278/" target="_blank" rel="noopener noreferrer" className="social-icon linkedin">
               <FaLinkedin size={24} />
             </a>
             <a href="https://github.com/kiranvpawar" target="_blank" rel="noopener noreferrer" className="social-icon github">

@@ -285,7 +285,7 @@ This portfolio template is open source and available for personal use.
 **Kiran Vijay Pawar**
 - Email: kiranvpawar369@gmail.com
 - Phone: +91 8550904989
-- LinkedIn: [linkedin.com/in/kiran-vijay-pawar](https://linkedin.com/in/kiran-vijay-pawar)
+- LinkedIn: [linkedin.com/in/kiran-pawar-143ab9278](https://www.linkedin.com/in/kiran-pawar-143ab9278/)
 - GitHub: [github.com/kiranvpawar](https://github.com/kiranvpawar)
 
 ## 🙏 Acknowledgments

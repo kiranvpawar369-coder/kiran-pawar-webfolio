@@ -111,7 +111,7 @@ const Contact = () => {
   const socialLinks = [
     {
       icon: FaLinkedin,
-      url: 'https://linkedin.com/in/kiran-vijay-pawar',
+      url: 'https://www.linkedin.com/in/kiran-pawar-143ab9278/',
       label: 'LinkedIn',
     },
     {
